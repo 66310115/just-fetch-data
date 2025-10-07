@@ -1,0 +1,9 @@
+6b0944d6-fbfc-4435-9e87-6624e8ebdc59
+
+
+
+
+curl --request GET \
+  --url 'https://apigw1.bot.or.th/bot/public/Stat-ReferenceRate/v2/DAILY_REF_RATE/?start_period=REPLACE_THIS_VALUE&end_period=REPLACE_THIS_VALUE' \
+  --header 'X-IBM-Client-Id: 6b0944d6-fbfc-4435-9e87-6624e8ebdc59' \
+  --header 'accept: application/json'
